@@ -32,10 +32,10 @@
 <text x="45" y="155" font-size="11" fill="#e5e7eb" font-family="monospace">HTML</text>
 <text x="200" y="155" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6×</text>
 <rect x="30" y="166" width="10" height="10" fill="#f43f5e" rx="2"/>
-<text x="45" y="176" font-size="11" fill="#e5e7eb" font-family="monospace">JavaScript</text>
-<text x="200" y="176" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6×</text>
+<text x="45" y="176" font-size="11" fill="#e5e7eb" font-family="monospace">Assembly</text>
+<text x="200" y="176" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5×</text>
 <rect x="30" y="187" width="10" height="10" fill="#84cc16" rx="2"/>
-<text x="45" y="197" font-size="11" fill="#e5e7eb" font-family="monospace">Assembly</text>
+<text x="45" y="197" font-size="11" fill="#e5e7eb" font-family="monospace">JavaScript</text>
 <text x="200" y="197" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5×</text>
 <rect x="30" y="208" width="10" height="10" fill="#fbbf24" rx="2"/>
 <text x="45" y="218" font-size="11" fill="#e5e7eb" font-family="monospace">Rust</text>
@@ -47,10 +47,10 @@
 <text x="45" y="260" font-size="11" fill="#e5e7eb" font-family="monospace">CSS</text>
 <text x="200" y="260" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4×</text>
 <rect x="30" y="271" width="10" height="10" fill="#4b5563" rx="2"/>
-<text x="45" y="281" font-size="11" fill="#e5e7eb" font-family="monospace">Other (18 langs)</text>
-<text x="200" y="281" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">23×</text>
+<text x="45" y="281" font-size="11" fill="#e5e7eb" font-family="monospace">Other (15 langs)</text>
+<text x="200" y="281" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">20×</text>
 
-  <path d="M318.00,88.00 A92,92 0 0 1 370.37,104.36 L351.02,132.31 A58,58 0 0 0 318.00,122.00 Z" fill="#f97316"/><path d="M370.37,104.36 A92,92 0 0 1 404.12,147.63 L372.29,159.59 A58,58 0 0 0 351.02,132.31 Z" fill="#eab308"/><path d="M404.12,147.63 A92,92 0 0 1 408.67,195.59 L375.16,189.83 A58,58 0 0 0 372.29,159.59 Z" fill="#22c55e"/><path d="M408.67,195.59 A92,92 0 0 1 388.35,239.28 L362.35,217.38 A58,58 0 0 0 375.16,189.83 Z" fill="#fb7185"/><path d="M388.35,239.28 A92,92 0 0 1 355.21,264.14 L341.46,233.04 A58,58 0 0 0 362.35,217.38 Z" fill="#a78bfa"/><path d="M355.21,264.14 A92,92 0 0 1 314.52,271.93 L315.81,237.96 A58,58 0 0 0 341.46,233.04 Z" fill="#f43f5e"/><path d="M314.52,271.93 A92,92 0 0 1 280.79,264.14 L294.54,233.04 A58,58 0 0 0 315.81,237.96 Z" fill="#84cc16"/><path d="M280.79,264.14 A92,92 0 0 1 252.33,244.44 L276.60,220.62 A58,58 0 0 0 294.54,233.04 Z" fill="#fbbf24"/><path d="M252.33,244.44 A92,92 0 0 1 236.11,221.92 L266.37,206.43 A58,58 0 0 0 276.60,220.62 Z" fill="#34d399"/><path d="M236.11,221.92 A92,92 0 0 1 227.33,195.59 L260.84,189.83 A58,58 0 0 0 266.37,206.43 Z" fill="#c084fc"/><path d="M227.33,195.59 A92,92 0 0 1 318.00,88.00 L318.00,122.00 A58,58 0 0 0 260.84,189.83 Z" fill="#4b5563"/>
+  <path d="M318.00,88.00 A92,92 0 0 1 372.67,106.00 L352.46,133.35 A58,58 0 0 0 318.00,122.00 Z" fill="#f97316"/><path d="M372.67,106.00 A92,92 0 0 1 405.94,152.97 L373.44,162.96 A58,58 0 0 0 352.46,133.35 Z" fill="#eab308"/><path d="M405.94,152.97 A92,92 0 0 1 406.94,203.52 L374.07,194.83 A58,58 0 0 0 373.44,162.96 Z" fill="#22c55e"/><path d="M406.94,203.52 A92,92 0 0 1 381.08,246.96 L357.77,222.22 A58,58 0 0 0 374.07,194.83 Z" fill="#fb7185"/><path d="M381.08,246.96 A92,92 0 0 1 343.28,268.46 L333.94,235.77 A58,58 0 0 0 357.77,222.22 Z" fill="#a78bfa"/><path d="M343.28,268.46 A92,92 0 0 1 307.05,271.35 L311.10,237.59 A58,58 0 0 0 333.94,235.77 Z" fill="#f43f5e"/><path d="M307.05,271.35 A92,92 0 0 1 272.53,259.98 L289.33,230.42 A58,58 0 0 0 311.10,237.59 Z" fill="#84cc16"/><path d="M272.53,259.98 A92,92 0 0 1 245.10,236.13 L272.04,215.38 A58,58 0 0 0 289.33,230.42 Z" fill="#fbbf24"/><path d="M245.10,236.13 A92,92 0 0 1 231.21,210.51 L263.28,199.23 A58,58 0 0 0 272.04,215.38 Z" fill="#34d399"/><path d="M231.21,210.51 A92,92 0 0 1 226.02,181.83 L260.01,181.15 A58,58 0 0 0 263.28,199.23 Z" fill="#c084fc"/><path d="M226.02,181.83 A92,92 0 0 1 318.00,88.00 L318.00,122.00 A58,58 0 0 0 260.01,181.15 Z" fill="#4b5563"/>
 
   <rect x="468" y="61" width="10" height="10" fill="#06b6d4" rx="2"/>
 <text x="483" y="71" font-size="11" fill="#e5e7eb" font-family="monospace">Rust</text>
@@ -66,13 +66,13 @@
 <text x="638" y="134" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">10k</text>
 <rect x="468" y="145" width="10" height="10" fill="#ffd166" rx="2"/>
 <text x="483" y="155" font-size="11" fill="#e5e7eb" font-family="monospace">CSS</text>
-<text x="638" y="155" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6.3k</text>
+<text x="638" y="155" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6.4k</text>
 <rect x="468" y="166" width="10" height="10" fill="#38bdf8" rx="2"/>
 <text x="483" y="176" font-size="11" fill="#e5e7eb" font-family="monospace">JavaScript</text>
-<text x="638" y="176" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4.6k</text>
+<text x="638" y="176" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4.7k</text>
 <rect x="468" y="187" width="10" height="10" fill="#818cf8" rx="2"/>
 <text x="483" y="197" font-size="11" fill="#e5e7eb" font-family="monospace">C#</text>
-<text x="638" y="197" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4.6k</text>
+<text x="638" y="197" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4.7k</text>
 <rect x="468" y="208" width="10" height="10" fill="#2dd4bf" rx="2"/>
 <text x="483" y="218" font-size="11" fill="#e5e7eb" font-family="monospace">Shell</text>
 <text x="638" y="218" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">2.3k</text>
@@ -84,9 +84,9 @@
 <text x="638" y="260" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1.7k</text>
 <rect x="468" y="271" width="10" height="10" fill="#4b5563" rx="2"/>
 <text x="483" y="281" font-size="11" fill="#e5e7eb" font-family="monospace">Other (16 langs)</text>
-<text x="638" y="281" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6.0k</text>
+<text x="638" y="281" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6.8k</text>
 
-  <path d="M756.00,88.00 A92,92 0 0 1 847.92,176.22 L813.95,177.62 A58,58 0 0 0 756.00,122.00 Z" fill="#06b6d4"/><path d="M847.92,176.22 A92,92 0 0 1 786.52,266.79 L775.24,234.72 A58,58 0 0 0 813.95,177.62 Z" fill="#6366f1"/><path d="M786.52,266.79 A92,92 0 0 1 697.26,250.80 L718.97,224.64 A58,58 0 0 0 775.24,234.72 Z" fill="#00c2a8"/><path d="M697.26,250.80 A92,92 0 0 1 665.92,198.71 L699.21,191.79 A58,58 0 0 0 718.97,224.64 Z" fill="#ff6b6b"/><path d="M665.92,198.71 A92,92 0 0 1 665.86,161.62 L699.17,168.41 A58,58 0 0 0 699.21,191.79 Z" fill="#ffd166"/><path d="M665.86,161.62 A92,92 0 0 1 675.21,135.99 L705.07,152.25 A58,58 0 0 0 699.17,168.41 Z" fill="#38bdf8"/><path d="M675.21,135.99 A92,92 0 0 1 691.63,114.27 L715.42,138.56 A58,58 0 0 0 705.07,152.25 Z" fill="#818cf8"/><path d="M691.63,114.27 A92,92 0 0 1 702.09,105.45 L722.01,133.00 A58,58 0 0 0 715.42,138.56 Z" fill="#2dd4bf"/><path d="M702.09,105.45 A92,92 0 0 1 712.29,99.04 L728.45,128.96 A58,58 0 0 0 722.01,133.00 Z" fill="#fb923c"/><path d="M712.29,99.04 A92,92 0 0 1 721.48,94.72 L734.24,126.24 A58,58 0 0 0 728.45,128.96 Z" fill="#e879f9"/><path d="M721.48,94.72 A92,92 0 0 1 756.00,88.00 L756.00,122.00 A58,58 0 0 0 734.24,126.24 Z" fill="#4b5563"/>
+  <path d="M756.00,88.00 A92,92 0 0 1 847.85,174.74 L813.91,176.69 A58,58 0 0 0 756.00,122.00 Z" fill="#06b6d4"/><path d="M847.85,174.74 A92,92 0 0 1 789.06,265.86 L776.84,234.13 A58,58 0 0 0 813.91,176.69 Z" fill="#6366f1"/><path d="M789.06,265.86 A92,92 0 0 1 700.15,253.11 L720.79,226.09 A58,58 0 0 0 776.84,234.13 Z" fill="#00c2a8"/><path d="M700.15,253.11 A92,92 0 0 1 666.91,202.95 L699.83,194.47 A58,58 0 0 0 720.79,226.09 Z" fill="#ff6b6b"/><path d="M666.91,202.95 A92,92 0 0 1 665.12,165.69 L698.71,170.98 A58,58 0 0 0 699.83,194.47 Z" fill="#ffd166"/><path d="M665.12,165.69 A92,92 0 0 1 673.34,139.61 L703.89,154.53 A58,58 0 0 0 698.71,170.98 Z" fill="#38bdf8"/><path d="M673.34,139.61 A92,92 0 0 1 688.76,117.21 L713.61,140.42 A58,58 0 0 0 703.89,154.53 Z" fill="#818cf8"/><path d="M688.76,117.21 A92,92 0 0 1 698.70,108.02 L719.88,134.62 A58,58 0 0 0 713.61,140.42 Z" fill="#2dd4bf"/><path d="M698.70,108.02 A92,92 0 0 1 708.55,101.18 L726.09,130.31 A58,58 0 0 0 719.88,134.62 Z" fill="#fb923c"/><path d="M708.55,101.18 A92,92 0 0 1 717.43,96.48 L731.68,127.34 A58,58 0 0 0 726.09,130.31 Z" fill="#e879f9"/><path d="M717.43,96.48 A92,92 0 0 1 756.00,88.00 L756.00,122.00 A58,58 0 0 0 731.68,127.34 Z" fill="#4b5563"/>
 
   <!-- ══ ROSTER ═══════════════════════════════════════════════ -->
   <line x1="30" y1="327" x2="850" y2="327"
@@ -110,16 +110,16 @@
 <rect x="30" y="388" width="9" height="9" fill="#fb7185" rx="1.5"/>
 <text x="44" y="397" font-size="11" fill="#e5e7eb" font-family="monospace">Shell</text>
 <text x="297" y="397" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">7× · 2.3k</text>
-<rect x="303" y="388" width="9" height="9" fill="#f43f5e" rx="1.5"/>
-<text x="317" y="397" font-size="11" fill="#e5e7eb" font-family="monospace">JavaScript</text>
-<text x="570" y="397" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6× · 4.6k</text>
-<rect x="576" y="388" width="9" height="9" fill="#a78bfa" rx="1.5"/>
-<text x="590" y="397" font-size="11" fill="#e5e7eb" font-family="monospace">HTML</text>
-<text x="843" y="397" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6× · 2.0k</text>
-<rect x="30" y="410" width="9" height="9" fill="#fbbf24" rx="1.5"/>
-<text x="44" y="419" font-size="11" fill="#e5e7eb" font-family="monospace">Rust</text>
-<text x="297" y="419" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5× · 24k</text>
-<rect x="303" y="410" width="9" height="9" fill="#84cc16" rx="1.5"/>
+<rect x="303" y="388" width="9" height="9" fill="#a78bfa" rx="1.5"/>
+<text x="317" y="397" font-size="11" fill="#e5e7eb" font-family="monospace">HTML</text>
+<text x="570" y="397" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">6× · 2.0k</text>
+<rect x="576" y="388" width="9" height="9" fill="#fbbf24" rx="1.5"/>
+<text x="590" y="397" font-size="11" fill="#e5e7eb" font-family="monospace">Rust</text>
+<text x="843" y="397" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5× · 24k</text>
+<rect x="30" y="410" width="9" height="9" fill="#84cc16" rx="1.5"/>
+<text x="44" y="419" font-size="11" fill="#e5e7eb" font-family="monospace">JavaScript</text>
+<text x="297" y="419" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5× · 4.7k</text>
+<rect x="303" y="410" width="9" height="9" fill="#f43f5e" rx="1.5"/>
 <text x="317" y="419" font-size="11" fill="#e5e7eb" font-family="monospace">Assembly</text>
 <text x="570" y="419" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">5× · 686</text>
 <rect x="576" y="410" width="9" height="9" fill="#34d399" rx="1.5"/>
@@ -127,13 +127,13 @@
 <text x="843" y="419" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4× · 16k</text>
 <rect x="30" y="432" width="9" height="9" fill="#c084fc" rx="1.5"/>
 <text x="44" y="441" font-size="11" fill="#e5e7eb" font-family="monospace">CSS</text>
-<text x="297" y="441" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4× · 6.3k</text>
+<text x="297" y="441" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4× · 6.4k</text>
 <rect x="303" y="432" width="9" height="9" fill="#374151" rx="1.5"/>
 <text x="317" y="441" font-size="11" fill="#e5e7eb" font-family="monospace">Dockerfile</text>
 <text x="570" y="441" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">4× · 306</text>
 <rect x="576" y="432" width="9" height="9" fill="#374151" rx="1.5"/>
 <text x="590" y="441" font-size="11" fill="#e5e7eb" font-family="monospace">C#</text>
-<text x="843" y="441" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">2× · 4.6k</text>
+<text x="843" y="441" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">2× · 4.7k</text>
 <rect x="30" y="454" width="9" height="9" fill="#374151" rx="1.5"/>
 <text x="44" y="463" font-size="11" fill="#e5e7eb" font-family="monospace">Jupyter Notebook</text>
 <text x="297" y="463" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">2× · —</text>
@@ -141,55 +141,55 @@
 <text x="317" y="463" font-size="11" fill="#e5e7eb" font-family="monospace">Java</text>
 <text x="570" y="463" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 1.4k</text>
 <rect x="576" y="454" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="590" y="463" font-size="11" fill="#e5e7eb" font-family="monospace">Svelte</text>
-<text x="843" y="463" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 988</text>
+<text x="590" y="463" font-size="11" fill="#e5e7eb" font-family="monospace">Batchfile</text>
+<text x="843" y="463" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 447</text>
 <rect x="30" y="476" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="44" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">Batchfile</text>
-<text x="297" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 447</text>
+<text x="44" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">PLpgSQL</text>
+<text x="297" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 397</text>
 <rect x="303" y="476" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="317" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">PLpgSQL</text>
-<text x="570" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 397</text>
+<text x="317" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">Lua</text>
+<text x="570" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 351</text>
 <rect x="576" y="476" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="590" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">Lua</text>
-<text x="843" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 351</text>
+<text x="590" y="485" font-size="11" fill="#e5e7eb" font-family="monospace">Elixir</text>
+<text x="843" y="485" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 74</text>
 <rect x="30" y="498" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="44" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">Haskell</text>
-<text x="297" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 192</text>
+<text x="44" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">PowerShell</text>
+<text x="297" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 20</text>
 <rect x="303" y="498" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="317" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">TypeScript</text>
-<text x="570" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 79</text>
+<text x="317" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">VHDL</text>
+<text x="570" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 10</text>
 <rect x="576" y="498" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="590" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">Elixir</text>
-<text x="843" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 74</text>
+<text x="590" y="507" font-size="11" fill="#e5e7eb" font-family="monospace">Verilog</text>
+<text x="843" y="507" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 8</text>
 <rect x="30" y="520" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="44" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">PowerShell</text>
-<text x="297" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 20</text>
+<text x="44" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">Go</text>
+<text x="297" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 3</text>
 <rect x="303" y="520" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="317" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">VHDL</text>
-<text x="570" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 10</text>
+<text x="317" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">CMake</text>
+<text x="570" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
 <rect x="576" y="520" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="590" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">Verilog</text>
-<text x="843" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 8</text>
+<text x="590" y="529" font-size="11" fill="#e5e7eb" font-family="monospace">GLSL</text>
+<text x="843" y="529" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
 <rect x="30" y="542" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="44" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">Go</text>
-<text x="297" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · 3</text>
+<text x="44" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">Vim Script</text>
+<text x="297" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
 <rect x="303" y="542" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="317" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">CMake</text>
-<text x="570" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
+<text x="317" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">Svelte</text>
+<text x="570" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 1.5k</text>
 <rect x="576" y="542" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="590" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">GLSL</text>
-<text x="843" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
+<text x="590" y="551" font-size="11" fill="#e5e7eb" font-family="monospace">HTML+Razor</text>
+<text x="843" y="551" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 1.1k</text>
 <rect x="30" y="564" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="44" y="573" font-size="11" fill="#e5e7eb" font-family="monospace">Vim Script</text>
-<text x="297" y="573" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">1× · —</text>
+<text x="44" y="573" font-size="11" fill="#e5e7eb" font-family="monospace">Haskell</text>
+<text x="297" y="573" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 280</text>
 <rect x="303" y="564" width="9" height="9" fill="#374151" rx="1.5"/>
-<text x="317" y="573" font-size="11" fill="#e5e7eb" font-family="monospace">HTML+Razor</text>
-<text x="570" y="573" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 927</text>
+<text x="317" y="573" font-size="11" fill="#e5e7eb" font-family="monospace">TypeScript</text>
+<text x="570" y="573" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 154</text>
 <rect x="576" y="564" width="9" height="9" fill="#374151" rx="1.5"/>
 <text x="590" y="573" font-size="11" fill="#e5e7eb" font-family="monospace">Erlang</text>
 <text x="843" y="573" font-size="11" fill="#6b7280" font-family="monospace" text-anchor="end">0× · 98</text>
 
 
   <text x="30" y="613" font-size="10" fill="#6b7280"
-        font-family="monospace">33 repos · 709 commits by @Thopterek · 97,628 lines · 30 languages</text>
+        font-family="monospace">33 repos · 723 commits by @Thopterek · 98,663 lines · 30 languages</text>
 </svg>
